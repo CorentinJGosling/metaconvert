@@ -1824,14 +1824,16 @@
       <div class="md-hero-inner">
         <div class="md-hero-copy">
           <div class="md-hero-eyebrow">
-            <span class="md-new">New</span> a framework inside metaConvert
+            <span class="md-new">New</span> a standalone error-detection framework
           </div>
           <h1>meta<span class="det">DETECT</span></h1>
           <p class="md-hero-tag">
-            metaDETECT is the <b>data-extraction error</b> framework now built
-            into <b>metaConvert</b>. As the package computes your effect sizes,
-            it checks every study in a pairwise meta-analysis and flags the
-            values that don't add up, before they reach your pooled estimate.
+            metaDETECT is a framework for detecting <b>data-extraction
+            errors</b> in pairwise, network, or IPD-meta-analysis: it checks every study and
+            flags the suspicious values, before they reach your pooled
+            estimate. Its criteria can be applied manually with any software - or can be run
+            automatically in <b>metaConvert</b>, which implements the framework
+            in full.
           </p>
 
           <div class="md-hero-cta">
@@ -2754,9 +2756,9 @@ res &lt;- <span class="fn">convert_df</span>(data, measure = <span class="str">"
           <div class="mdp-kicker part-head">Part 2 &middot; A worked review</div>
           <h3 class="rv-h">Verifying a suspect estimate, from plot to author query</h3>
           <p class="mdp-intro">
-            A published forest plot reports each trial's group statistics
-            alongside the effect size they yield. The procedure below re-derives
-            those effect sizes with metaConvert and checks them with metaDETECT.
+            Imagine you are a reviewer or a member of an editorial team and want
+            to critically appraise the meta-analytic findings of a paper. 
+            The steps below shows the concrete procedure, step by step, to double check the results.
           </p>
 
           <div class="mw">
