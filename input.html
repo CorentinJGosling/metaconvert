@@ -734,7 +734,9 @@
             ancova_means: ['reverse_ancova_means'],
             ancova_md: ['reverse_ancova_md'],
             plot_means: ['reverse_plot_means'],
-            plot_ancova: ['reverse_plot_ancova_means']
+            plot_ancova: ['reverse_plot_ancova_means'],
+            user_crude: ['reverse_user_es_crude'],
+            user_adjusted: ['reverse_user_es_adj']
         };
         function reverseColsFor(ids) {
             return [...new Set(ids.flatMap(id => REVERSE_BY_TEMPLATE[id] || []))];
